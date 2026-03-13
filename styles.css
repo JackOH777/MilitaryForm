@@ -1,0 +1,65 @@
+body {
+    background-color: darkolivegreen;
+}
+
+body {
+    text-align: center;
+}
+
+body {
+    font-size: larger;
+}
+
+label {
+    border-style: hidden;
+}
+
+div {
+    background-color: white;
+    margin-left: 32%;
+    margin-right: 32%;
+}
+
+h1 {
+    background-color: white;
+}
+
+p {
+    background-color: white;
+    margin-left: 40%;
+    margin-right: 40%;
+}
+
+div1 {
+    background-color: white;
+    margin-left: 30%;
+    margin-right: 30%;
+}
+
+p1 {
+    background-color: white;
+    margin-left: 25%;
+    margin-right: 25%;
+}
+
+button {
+    scale: 200%;
+}
+
+.answer {
+    background-color: white;
+    margin-left: 40%;
+    margin-right: 40%;
+}
+
+.choice {
+    background-color: white;
+    margin-left: 45%;
+    margin-right: 45%;
+}
+
+.info {
+    background-color: white;
+    margin-left: 32%;
+    margin-right: 32%;
+}

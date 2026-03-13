@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+
+<body>
+    <h1 id="title">MILITARY APPLICATION FILE </h1>
+    <p id="description">Fill out all required information.</p>
+    <br>
+    <br>
+    <p1>BASIC INFORMATION</p1>
+    <br>
+    <br>
+    <form id="survey-form">
+        <div class="info">
+        <label for="firstname" id="firstname-label">First Name</label>
+        <input id="firstname" required type="text" placeholder="Enter your name">
+        <br>
+        <label for="surname" id="surname-label">Surname</label>
+        <input id="surname" required type="surname" placeholder="Enter your surname">
+        <br>
+        <label for="d.o.b" id="d.o.b-label">D.O.B</label>
+        <input id="d.o.b" required type="date">
+        <label for="age" id="age-label">Age</label>
+        <input id="age" required type="number" min="18" max="99">
+        </div>
+        <br>
+        <br>
+        <div>GENDER</div>
+        <div class="choice">
+            <label for="male">Male</label>
+            <input required type="radio" name="gender" id="male">
+        </div>
+        <div class="choice">
+            <label for="female">Female</label>
+            <input required type="radio" name="gender" id="female">
+        </div>
+        <div class="choice">
+            <label for="other">Other</label>
+            <input required type="radio" name="gender" id="other">
+        </div>
+        <br>
+        <div class="choice">
+            <label for="height">Height</label>
+            <select id="height" name="height">
+                <option value="1.55-1.59">1.55-.159</option>
+                <option value="1.60-1.64">1.60-1.64</option>
+                <option value="1.65-1.69">1.65-1.69</option>
+                <option value="1.70-1.74">1.70-.174</option>
+                <option value="1.75-1.79">1.75-1.79</option>
+                <option value="1.80-1.84">1.80-1.84</option>
+                <option value="1.85-1.89">1.85-1.89</option>
+                <option value="1.90-1.95">1.90-1.95</option>
+            </select>
+
+        </div>
+        <br>
+        <br>
+        <br>
+        <div>CONTACT INFORMATION</div>
+        <br>
+        <div>
+            <form id="survey-form">
+                <label for="address" id="address-label">Address(s)</label>
+                <input id="address" required type="text" placeholder="Line 1">
+                <input id="address" type="text" placeholder="Line 2">
+                <input id="address" type="text" placeholder="Line 3">
+                <br>
+                <label for="town" id="town-label">Town</label>
+                <input id="town" required type="text" placeholder="Town">
+                <br>
+                <label for="countryoforigin" id="countryoforigin-label">Country of Origin</label>
+                <input id="countryoforigin" required type="text" placeholder="Country">
+                <br>
+                <br>
+                <label for="email" id="email-label">Email</label>
+                <input id="email" required type="email" placeholder="Example@email.com">
+                <br>
+                <label for="phone" id="phone-label">Phone Number</label>
+                <input id="phone" required type="tel" placeholder="(XXX) XXX-XXXX">
+        </div>
+        <br>
+        <br>
+        <br>
+        <div>MEDICAL INFORMATION</div>
+
+        <p>Answer if these apply to you.</p>
+        <div1>ASTHMA</div1>
+        <div class="answer">
+            <label for="yes">Yes</label>
+            <input required type="radio" name="asthma" id="yes">
+        </div>
+        <div class="answer">
+            <label for="no">No</label>
+            <input required type="radio" name="asthma" id="no">
+        </div>
+        <br>
+        <div1>ARTHRITIS</div1>
+        <div class="answer">
+            <label for="yes">Yes</label>
+            <input required type="radio" name="arthritis" id="yes">
+        </div>
+        <div class="answer">
+            <label for="no">No</label>
+            <input required type="radio" name="arthritis" id="no">
+        </div>
+        <br>
+        <div1>ANXIETY</div1>
+        <div class="answer">
+            <label for="yes">Yes</label>
+            <input required type="radio" name="anxiety" id="yes">
+        </div>
+        <div class="answer">
+            <label for="no">No</label>
+            <input required type="radio" name="anxiety" id="no">
+        </div>
+        <br>
+        <div1>HEART DISEASE</div1>
+        <div class="answer">
+            <label for="yes">Yes</label>
+            <input required type="radio" name="heartdisease" id="yes">
+        </div>
+        <div class="answer">
+            <label for="no">No</label>
+            <input required type="radio" name="heartdisease" id="no">
+        </div>
+        <br>
+        <div1>LUNG DISEASE</div1>
+        <div class="answer">
+            <label for="yes">Yes</label>
+            <input required type="radio" name="lungdisease" id="yes">
+        </div>
+        <div class="answer">
+            <label for="no">No</label>
+            <input required type="radio" name="lungdisease" id="no">
+        </div>
+        <br>
+        <div1>Any form of CANCER</div1>
+        <div class="answer">
+            <label for="yes">Yes</label>
+            <input required type="radio" name="anyformofcancer" id="yes">
+        </div>
+        <div class="answer">
+            <label for="no">No</label>
+            <input required type="radio" name="anyformofcancer" id="no">
+        </div>
+        <br>
+        <div1>EPILEPSY</div1>
+        <div class="answer">
+            <label for="yes">Yes</label>
+            <input required type="radio" name="epilepsy" id="yes">
+        </div>
+        <div class="answer">
+            <label for="no">No</label>
+            <input required type="radio" name="epilepsy" id="no">
+        </div>
+        <br>
+        <div1>MIGRAINES</div1>
+        <div class="answer">
+            <label for="yes">Yes</label>
+            <input required type="radio" name="migraines" id="yes">
+        </div>
+        <div class="answer">
+            <label for="no">No</label>
+            <input required type="radio" name="migraines" id="no">
+        </div>
+        <br>
+        <br>
+        <br>
+        <button>Submit</button>
+        <br>
+        <br>
+        <br>
+        <br>
+    </form>
+</body>
+
+</html>
